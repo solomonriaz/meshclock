@@ -1,0 +1,76 @@
+{
+  "sizes": [
+    {
+      "clocks": 25,
+      "chain_error": 2.04,
+      "mesh_error": 1.28,
+      "chain_predicted": 2.0,
+      "mesh_predicted": 1.18,
+      "corner_chain": 2.83,
+      "corner_mesh": 1.46,
+      "rounds_to_agree": 12
+    },
+    {
+      "clocks": 100,
+      "chain_error": 2.76,
+      "mesh_error": 1.28,
+      "chain_predicted": 3.0,
+      "mesh_predicted": 1.4,
+      "corner_chain": 4.24,
+      "corner_mesh": 1.74,
+      "rounds_to_agree": 29
+    },
+    {
+      "clocks": 400,
+      "chain_error": 4.56,
+      "mesh_error": 1.67,
+      "chain_predicted": 4.36,
+      "mesh_predicted": 1.59,
+      "corner_chain": 6.16,
+      "corner_mesh": 1.97,
+      "rounds_to_agree": 63
+    },
+    {
+      "clocks": 900,
+      "chain_error": 5.26,
+      "mesh_error": 1.62,
+      "chain_predicted": 5.39,
+      "mesh_predicted": 1.69,
+      "corner_chain": 7.62,
+      "corner_mesh": 2.1,
+      "rounds_to_agree": 100
+    }
+  ],
+  "broken": [
+    {
+      "broken_links": 0.0,
+      "chain": 2.83,
+      "mesh": 0.71,
+      "suspicious": 0.72
+    },
+    {
+      "broken_links": 0.05,
+      "chain": 32.81,
+      "mesh": 8.54,
+      "suspicious": 1.18
+    },
+    {
+      "broken_links": 0.1,
+      "chain": 45.19,
+      "mesh": 12.36,
+      "suspicious": 2.48
+    },
+    {
+      "broken_links": 0.2,
+      "chain": 66.56,
+      "mesh": 17.9,
+      "suspicious": 9.03
+    },
+    {
+      "broken_links": 0.3,
+      "chain": 83.07,
+      "mesh": 21.0,
+      "suspicious": 16.67
+    }
+  ]
+}
