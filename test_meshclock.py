@@ -125,3 +125,11 @@ def test_suspicion_costs_little_when_all_links_are_fine():
 def test_an_island_is_noticed():
     with pytest.raises(ValueError, match="not connected"):
         synchronise(4, [Link(0, 1, 0, 1), Link(2, 3, 0, 1)])
+
+
+def test_a_link_that_claims_to_be_perfect_is_refused():
+    # Clocks that only count whole milliseconds can give the same answer every time.
+    links = [link(0, 1, [0, 1, 2], [5, 5, 5], at=2), Link(1, 2, 1, 1.0)]
+    for solve in (lambda: synchronise(3, links), lambda: talk(3, links, 10)):
+        with pytest.raises(ValueError, match="variance"):
+            solve()
