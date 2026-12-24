@@ -63,6 +63,10 @@ def _laplacian(n: int, a: np.ndarray, b: np.ndarray, weight: np.ndarray) -> np.n
 
 
 def _columns(links: Sequence[Link]) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
+    if any(not x.variance > 0 for x in links):
+        raise ValueError(
+            "every link needs a variance above 0, at least the precision of the clocks"
+        )
     a, b = np.array([x.a for x in links]), np.array([x.b for x in links])
     return a, b, np.array([x.offset for x in links]), 1 / np.array([x.variance for x in links])
 
